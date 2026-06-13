@@ -1,0 +1,259 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin Karimov",
+      "role": "Administrator"
+    },
+    {
+      "id": "u2",
+      "name": "Dr. Anvar",
+      "role": "Clinician"
+    },
+    {
+      "id": "u3",
+      "name": "Gulnora Qabulxona",
+      "role": "Receptionist"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "d1",
+      "fullName": "Dr. Anvar Karimov",
+      "specialty": "Umumiy amaliyot",
+      "department": "Birlamchi tibbiy yordam",
+      "contactDetails": "anvar.k@caretrack.uz",
+      "availability": "Dush-Jum 9:00-17:00"
+    },
+    {
+      "id": "d2",
+      "fullName": "Dr. Nilufar Rahimova",
+      "specialty": "Kardiologiya",
+      "department": "Ixtisoslashtirilgan",
+      "contactDetails": "nilufar.r@caretrack.uz",
+      "availability": "Sesh-Pay 10:00-16:00"
+    },
+    {
+      "id": "d3",
+      "fullName": "Dr. Jasur Toshmatov",
+      "specialty": "Nevrologiya",
+      "department": "Ixtisoslashtirilgan",
+      "contactDetails": "jasur.t@caretrack.uz",
+      "availability": "Dush, Chor, Jum 8:00-14:00"
+    },
+    {
+      "id": "d4",
+      "fullName": "Dr. Sardor Alimov",
+      "specialty": "Ortopediya",
+      "department": "Jarrohlik",
+      "contactDetails": "sardor.a@caretrack.uz",
+      "availability": "Dush-Pay 9:00-18:00"
+    },
+    {
+      "id": "d5",
+      "fullName": "Dr. Malika Usmanova",
+      "specialty": "Dermatologiya",
+      "department": "Ixtisoslashtirilgan",
+      "contactDetails": "malika.u@caretrack.uz",
+      "availability": "Chor-Jum 9:00-17:00"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p1",
+      "fullName": "Bobur Nazarov",
+      "age": 45,
+      "gender": "Erkak",
+      "phoneNumber": "+998 90 123-45-67",
+      "address": "Toshkent sh., Chilonzor t., 12-uy",
+      "assignedDoctorId": "d1",
+      "registrationDate": "2023-01-15",
+      "emergencyContact": {
+        "name": "Nodira Nazarova",
+        "relationship": "Turmush o'rtog'i",
+        "phone": "+998 90 123-45-68"
+      }
+    },
+    {
+      "id": "p2",
+      "fullName": "Dilnoza Ergasheva",
+      "age": 32,
+      "gender": "Ayol",
+      "phoneNumber": "+998 91 234-56-78",
+      "address": "Toshkent sh., Yunusobod t., 5-uy",
+      "assignedDoctorId": "d2",
+      "registrationDate": "2023-03-22",
+      "emergencyContact": {
+        "name": "Aziz Ergashev",
+        "relationship": "Aka",
+        "phone": "+998 91 234-56-79"
+      }
+    },
+    {
+      "id": "p3",
+      "fullName": "Rustam Qodirov",
+      "age": 68,
+      "gender": "Erkak",
+      "phoneNumber": "+998 93 345-67-89",
+      "address": "Samarqand sh., Registon ko'chasi, 8-uy",
+      "assignedDoctorId": "d3",
+      "registrationDate": "2022-11-05",
+      "emergencyContact": {
+        "name": "Kamola Qodirova",
+        "relationship": "Qizi",
+        "phone": "+998 93 345-67-90"
+      }
+    },
+    {
+      "id": "p4",
+      "fullName": "Shahlo Mirzayeva",
+      "age": 28,
+      "gender": "Ayol",
+      "phoneNumber": "+998 94 456-78-90",
+      "address": "Buxoro sh., Navoiy ko'chasi, 3-uy",
+      "assignedDoctorId": "d1",
+      "registrationDate": "2023-06-10",
+      "emergencyContact": {
+        "name": "Akbar Mirzayev",
+        "relationship": "Otasi",
+        "phone": "+998 94 456-78-91"
+      }
+    },
+    {
+      "id": "p5",
+      "fullName": "Komil Abdullayev",
+      "age": 55,
+      "gender": "Erkak",
+      "phoneNumber": "+998 95 567-89-01",
+      "address": "Namangan sh., Bobur ko'chasi, 15-uy",
+      "assignedDoctorId": "d4",
+      "registrationDate": "2023-02-18",
+      "emergencyContact": {
+        "name": "Barno Abdullayeva",
+        "relationship": "Turmush o'rtog'i",
+        "phone": "+998 95 567-89-02"
+      }
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "diag1",
+      "patientId": "p1",
+      "icdCode": "I10",
+      "title": "Asosiy (birlamchi) gipertoniya",
+      "description": "Bir necha tashrif davomida qon bosimi ko'rsatkichlari yuqori.",
+      "severity": "Moderate",
+      "diagnosisDate": "2023-02-01",
+      "doctorId": "d1"
+    },
+    {
+      "id": "diag2",
+      "patientId": "p2",
+      "icdCode": "E11.9",
+      "title": "2-turdagi qandli diabet",
+      "description": "Asoratsiz. Parhez va metformin bilan boshqarilmoqda.",
+      "severity": "Moderate",
+      "diagnosisDate": "2023-04-10",
+      "doctorId": "d2"
+    },
+    {
+      "id": "diag3",
+      "patientId": "p3",
+      "icdCode": "G30.9",
+      "title": "Altsgeymer kasalligi, aniqlanmagan",
+      "description": "Erta bosqichdagi xotira yo'qolishi va kognitiv pasayish.",
+      "severity": "Severe",
+      "diagnosisDate": "2022-12-15",
+      "doctorId": "d3"
+    },
+    {
+      "id": "diag4",
+      "patientId": "p4",
+      "icdCode": "J45.909",
+      "title": "Aniqlanmagan astma, asoratsiz",
+      "description": "Vaqti-vaqti bilan nafas qisilishi, albuterol ingalyatori buyurildi.",
+      "severity": "Mild",
+      "diagnosisDate": "2023-06-15",
+      "doctorId": "d1"
+    },
+    {
+      "id": "diag5",
+      "patientId": "p5",
+      "icdCode": "M54.5",
+      "title": "Bel og'rig'i",
+      "description": "Surunkali bel og'rig'i, fizioterapiyaga yo'llanma berildi.",
+      "severity": "Moderate",
+      "diagnosisDate": "2023-03-05",
+      "doctorId": "d4"
+    }
+  ],
+  "referrals": [
+    {
+      "id": "ref1",
+      "patientId": "p1",
+      "fromDoctorId": "d1",
+      "toDepartment": "Kardiologiya",
+      "toDoctorId": "d2",
+      "reason": "Dori-darmonlarga qaramay doimiy gipertoniya.",
+      "status": "Pending",
+      "date": "2023-07-01"
+    },
+    {
+      "id": "ref2",
+      "patientId": "p5",
+      "fromDoctorId": "d4",
+      "toDepartment": "Nevrologiya",
+      "toDoctorId": "d3",
+      "reason": "Asab shikastlanishi ehtimolini baholash.",
+      "status": "Approved",
+      "date": "2023-06-20"
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "a-6e830294-f795-4a6d-930e-8ad915f4e6c2",
+      "actorName": "Admin Karimov",
+      "actorRole": "Administrator",
+      "action": "LOGIN",
+      "resource": "System",
+      "timestamp": "2026-06-07T15:15:28.736Z",
+      "details": "Foydalanuvchi tizimga kirdi"
+    },
+    {
+      "id": "a-92c700b9-4d1b-4629-9160-d15dfc9d256b",
+      "actorName": "Gulnora Qabulxona",
+      "actorRole": "Receptionist",
+      "action": "LOGIN",
+      "resource": "System",
+      "timestamp": "2026-06-07T15:15:11.280Z",
+      "details": "Foydalanuvchi tizimga kirdi"
+    },
+    {
+      "id": "a-5029c7c3-782f-4853-a9d3-5a648b2efb01",
+      "actorName": "Dr. Anvar",
+      "actorRole": "Clinician",
+      "action": "LOGIN",
+      "resource": "System",
+      "timestamp": "2026-06-07T15:15:00.636Z",
+      "details": "Foydalanuvchi tizimga kirdi"
+    },
+    {
+      "id": "a-2dad6549-db98-4156-892b-c0cc82ee62b1",
+      "actorName": "Admin Karimov",
+      "actorRole": "Administrator",
+      "action": "LOGIN",
+      "resource": "System",
+      "timestamp": "2026-06-07T15:12:48.265Z",
+      "details": "Foydalanuvchi tizimga kirdi"
+    },
+    {
+      "id": "a1",
+      "actorName": "Tizim",
+      "actorRole": "Administrator",
+      "action": "CREATE",
+      "resource": "System",
+      "timestamp": "2024-01-01T00:00:00.000Z",
+      "details": "Tizim boshlang'ich ma'lumotlar bilan ishga tushirildi."
+    }
+  ]
+}

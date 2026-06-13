@@ -1,0 +1,15 @@
+{
+  "name": "caretrack-server",
+  "version": "1.0.0",
+  "description": "CareTrack Tibbiy Yozuvlarni Boshqarish Tizimi - Backend",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  }
+}
